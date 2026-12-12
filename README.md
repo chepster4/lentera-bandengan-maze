@@ -1,8 +1,8 @@
 # Lentera Bandengan
 
-![make.fun competition](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![rank](https://make.fun/badge/best-maze-game-20261212-1200/chepster4/lentera-bandengan-maze/rank.svg)
-![reward](https://make.fun/badge/best-maze-game-20261212-1200/chepster4/lentera-bandengan-maze/reward.svg)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/chepster4/lentera-bandengan-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/chepster4/lentera-bandengan-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A complete, original maze game for the make.fun **Make the best maze game**
 bounty: a night-market labyrinth on the Jepara coast of Central Java. You
